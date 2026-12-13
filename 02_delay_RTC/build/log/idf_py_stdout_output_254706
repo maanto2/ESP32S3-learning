@@ -1,0 +1,59 @@
+Command: ninja flash
+[1/5] cd /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build && /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/partition_table/partition-table.bin /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/02_delay_RTC.bin
+02_delay_RTC.bin binary size 0x28390 bytes. Smallest app partition is 0x100000 bytes. 0xd7c70 bytes (84%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] cd /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader && /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] Running utility command for flash
+esptool --chip esp32s3 -p /dev/ttyACM0 -b 460800 --before=default-reset --after=hard-reset write-flash --flash-mode dio --flash-freq 80m --flash-size 2MB 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 02_delay_RTC.bin
+esptool v5.6.0
+Serial port /dev/ttyACM0:
+Connecting....
+Connected to ESP32-S3 on /dev/ttyACM0:
+Chip type:          ESP32-S3 (QFN56) (revision v0.2)
+Features:           Wi-Fi, BT 5 (LE), Dual Core + LP Core, 240MHz, Embedded PSRAM 8MB (AP_3v3)
+Crystal frequency:  40MHz
+USB mode:           USB-Serial/JTAG
+MAC:                84:fc:e6:5d:dc:f8
+
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+
+Configuring flash size...
+
+Writing 'bootloader/bootloader.bin' at 0x00000000...
+SHA digest in image updated.
+Flash will be erased from 0x00000000 to 0x00005fff...
+Compressed 21056 bytes to 13535...
+Writing at 0x00005240 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 13.22kB/13.22kB [0s] 
+Wrote 21056 bytes (13535 compressed) at 0x00000000 in 0.3 seconds (642.2 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing 'partition_table/partition-table.bin' at 0x00008000...
+Flash will be erased from 0x00008000 to 0x00008fff...
+Compressed 3072 bytes to 103...
+Writing at 0x00008c00 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 103B/103B [0s] 
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (578.3 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Writing '02_delay_RTC.bin' at 0x00010000...
+Flash will be erased from 0x00010000 to 0x00038fff...
+Compressed 164752 bytes to 91084...
+Writing at 0x0001c0dc ━━━━━                           18.0% 16.00kB/88.95kB [0s] 
+Writing at 0x0002208c ━━━━━━━━━━╸                     36.0% 32.00kB/88.95kB [0s] 
+Writing at 0x000283b4 ━━━━━━━━━━━━━━━━                54.0% 48.00kB/88.95kB [0s] 
+Writing at 0x0002e205 ━━━━━━━━━━━━━━━━━━━━━╸          72.0% 64.00kB/88.95kB [0s] 
+Writing at 0x00034a35 ━━━━━━━━━━━━━━━━━━━━━━━━━━╸     89.9% 80.00kB/88.95kB [0s] 
+Writing at 0x00038390 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.0% 88.95kB/88.95kB [0s] 
+Wrote 164752 bytes (91084 compressed) at 0x00010000 in 0.9 seconds (1423.4 kbit/s).
+Verifying written data...
+Hash of data verified.
+
+Hard resetting via RTS pin...

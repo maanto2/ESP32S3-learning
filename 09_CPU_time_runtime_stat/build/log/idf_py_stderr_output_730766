@@ -1,0 +1,25 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/09_CPU_time_runtime_stat.elf /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+--- esp-idf-monitor 1.10.0 on /dev/ttyACM0 115200
+--- Quit: Ctrl+T | Menu: Ctrl+G | Help: Ctrl+G followed by Ctrl+H
+--- NOTE: Loaded custom configuration from /home/robinhood/.config/esp-idf-monitor/esp-idf-monitor.cfg
+--- 0x42006b53: uart_ll_get_txfifo_len at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hal_uart/esp32s3/include/hal/uart_ll.h:434(inlined by) uart_tx_char at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_driver_uart/src/uart_vfs.c:190
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200a196: task_wdt_timeout_handling at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/task_wdt/task_wdt.c:436
+--- 0x4200a5a8: task_wdt_isr at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/task_wdt/task_wdt.c:509
+--- 0x40376e15: _xt_lowint1 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/xtensa_vectors.S:1232
+--- 0x42006b4d: uart_tx_char at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_driver_uart/src/uart_vfs.c:188
+--- 0x420072cd: uart_write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_driver_uart/src/uart_vfs.c:245
+--- 0x42008095: esp_vfs_write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/vfs/vfs_calls.c:77
+--- 0x420065ea: write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_libc/src/syscalls.c:51
+--- 0x42001324: console_write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_stdio/stdio_vfs.c:84
+--- 0x42008095: esp_vfs_write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/vfs/vfs_calls.c:77
+--- 0x420065ea: write at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_libc/src/syscalls.c:51
+--- 0x4200cb21: bufio_write at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/stdio_private.h:183(inlined by) __bufio_flush_locked at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:62
+--- 0x4200ae76: __bufio_put at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/bufio.c:187
+--- 0x4200b2b9: vfprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/vfprintf.c:581
+--- 0x4200bd57: vprintf at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/build/build-picolibc-build-x86_64-build_pc-linux-gnu/../../../src/picolibc-git-1738c754/newlib/libc/tinystdio/vprintf.c:38
+--- 0x4037da07: esp_log_va at /home/robinhood/.espressif/v6.0.1/esp-idf/components/log/src/log.c:43(inlined by) esp_log at /home/robinhood/.espressif/v6.0.1/esp-idf/components/log/src/log.c:88
+--- 0x42008739: myTask1 at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:12
+--- 0x4200dd8e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+

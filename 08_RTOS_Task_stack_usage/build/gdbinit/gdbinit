@@ -1,0 +1,2 @@
+source /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/build/gdbinit/symbols
+source /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/build/gdbinit/connect

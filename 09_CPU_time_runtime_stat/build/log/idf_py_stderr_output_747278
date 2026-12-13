@@ -1,0 +1,57 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/09_CPU_time_runtime_stat.elf /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+--- esp-idf-monitor 1.10.0 on /dev/ttyACM0 115200
+--- Quit: Ctrl+T | Menu: Ctrl+G | Help: Ctrl+G followed by Ctrl+H
+--- NOTE: Loaded custom configuration from /home/robinhood/.config/esp-idf-monitor/esp-idf-monitor.cfg
+--- 0x4200da5e: panic_print_str at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/panic.c:137
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200f6e6: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4200f6e3: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x42008831: app_main at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:43
+--- 0x42006143: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200de3e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a509: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200f6e6: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4200f6e3: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x42008831: app_main at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:43
+--- 0x42006143: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200de3e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a509: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200f6e6: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4200f6e3: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x42008831: app_main at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:43
+--- 0x42006143: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200de3e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a509: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200f6e6: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4200f6e3: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x42008831: app_main at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:43
+--- 0x42006143: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200de3e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a509: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4200f6e6: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4200f6e3: vTaskGetRunTimeStats at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c:5584
+--- 0x42008831: app_main at /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/main/09_CPU_time_runtime_stat.c:43
+--- 0x42006143: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200de3e: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a509: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+

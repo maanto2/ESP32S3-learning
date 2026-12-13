@@ -1,0 +1,185 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/03_intern_temp/build/03_intern_temp.elf /home/robinhood/11_ESP32_Learning/00_Learning/03_intern_temp/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c28f
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 06:48:23[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=097f4h ( 38900) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=0001981c vaddr=3fc90100 size=030cch ( 12492) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c8f0 vaddr=40374000 size=03728h ( 14120) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=10cfch ( 68860) map[0m
+[0;32mI (121) esp_image: segment 4: paddr=00030d24 vaddr=40377728 size=08958h ( 35160) load[0m
+[0;32mI (129) esp_image: segment 5: paddr=00039684 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (135) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (135) boot: Disabling RNG early entropy source...[0m
+[0;32mI (147) cpu_start: Multicore app[0m
+[0;32mI (155) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (156) cpu_start: Pro cpu start user code[0m
+[0;32mI (156) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (158) app_init: Application information:[0m
+[0;32mI (161) app_init: Project name:     03_intern_temp[0m
+[0;32mI (166) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 06:48:20[0m
+[0;32mI (174) app_init: ELF file SHA256:  5fc14d3c3...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93B90 len 00055B80 (342 KiB): RAM[0m
+[0;32mI (205) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (211) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (216) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (1263) temperature_sensor: Range [-10°C ~ 80°C], error < 1°C[0m
+[0;32mI (1263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (3263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (5263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (7263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (9263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (11263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (13263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (15263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (17263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (19263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (21263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (23263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (25263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (27263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (29263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (31263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (33263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (35263) TEMP_SENSOR: Temperature: 22.80°C[0m
+[0;32mI (37263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (39263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (41263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (43263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (45263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (47263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (49263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (51263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (53263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (55263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (57263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (59263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (61263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (63263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (65263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (67263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (69263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (71263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (73263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (75263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (77263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (79263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (81263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (83263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (85263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (87263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (89263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (91263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (93263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (95263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (97263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (99263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (101263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (103263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (105263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (107263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (109263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (111263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (113263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (115263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (117263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (119263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (121263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (123263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (125263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (127263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (129263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (131263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (133263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (135263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (137263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (139263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (141263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (143263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (145263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (147263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (149263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (151263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (153263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (155263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (157263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (159263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (161263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (163263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (165263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (167263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (169263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (171263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (173263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (175263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (177263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (179263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (181263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (183263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (185263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (187263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (189263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (191263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (193263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (195263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (197263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (199263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (201263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (203263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (205263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (207263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (209263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (211263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (213263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (215263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (217263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (219263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (221263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (223263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (225263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (227263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (229263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (231263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (233263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (235263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (237263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (239263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (241263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (243263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (245263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (247263) TEMP_SENSOR: Temperature: 23.80°C[0m
+[0;32mI (249263) TEMP_SENSOR: Temperature: 23.80°C[0m

@@ -1,0 +1,508 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/09_CPU_time_runtime_stat.elf /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 sizeGuru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.[0m
+
+Core  0 register dump:
+PC      ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4200da5e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (134) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (146) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (157) app_init: Application information:[0m
+[0;32mI (161) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (166) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  62d5c8bb7...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (206) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (211) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (216) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10537		24%
+IDLE1          	9806		22%
+IDLE0          	0		<1%
+ipc1           	32256		74%
+ipc0           	32117		74%
+
+[0;32mI (273) myTask2: Running[0m
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	14889		23%
+main           	10773		17%
+IDLE1          	27342		43%
+IDLE0          	2227		3%
+myTask2        	2464		3%
+ipc0           	32117		51%
+ipc1           	32256		51%
+
+[0;32mI (273) myTask1: Task1 State: 1[0m
+[0;32mI (303) myTask2: Task2 State: 0[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4200f6e6  PS      : 0x00060130  A0      : 0x82008834  A1      : 0x3fc967b0  
+A2      : 0x00000000  A3      : 0x3c02544c  A4      : 0x3c025474  A5      : 0x0000012f  
+A6      : 0x3c02544c  A7      : 0x00000000  A8      : 0x00000000  A9      : 0x3fc96760  
+A10     : 0x00000020  A11     : 0x3fc967d0  A12     : 0x3fc967b0  A13     : 0x0000000c  
+A14     : 0xb33fffff  A15     : 0x00060e23  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4200f6e3:0x3fc967b0 0x42008831:0x3fc967f0 0x42006143:0x3fc96870 0x4200de3e:0x3fc968a0
+
+
+
+
+ELF file SHA256: 62d5c8bb7
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a509
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (133) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (145) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (165) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  62d5c8bb7...[0m
+[0;32mI (178) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (205) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (210) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (215) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (224) spi_flash: flash io: dio[0m
+[0;33mW (227) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10538		24%
+IDLE1          	9805		22%
+IDLE0          	0		<1%
+ipc1           	32257		74%
+ipc0           	32117		74%
+
+[0;32mI (273) myTask2: Running[0m
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	14889		23%
+main           	10773		17%
+IDLE1          	27342		43%
+IDLE0          	2227		3%
+myTask2        	2463		3%
+ipc0           	32117		51%
+ipc1           	32257		51%
+
+[0;32mI (273) myTask1: Task1 State: 1[0m
+[0;32mI (303) myTask2: Task2 State: 0[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4200f6e6  PS      : 0x00060130  A0      : 0x82008834  A1      : 0x3fc967b0  
+A2      : 0x00000000  A3      : 0x3c02544c  A4      : 0x3c025474  A5      : 0x0000012f  
+A6      : 0x3c02544c  A7      : 0x00000000  A8      : 0x00000000  A9      : 0x3fc96760  
+A10     : 0x00000020  A11     : 0x3fc967d0  A12     : 0x3fc967b0  A13     : 0x0000000c  
+A14     : 0xb33fffff  A15     : 0x00060e23  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4200f6e3:0x3fc967b0 0x42008831:0x3fc967f0 0x42006143:0x3fc96870 0x4200de3e:0x3fc968a0
+
+
+
+
+ELF file SHA256: 62d5c8bb7
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a509
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (133) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (145) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (165) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  62d5c8bb7...[0m
+[0;32mI (178) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (205) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (210) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (215) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (224) spi_flash: flash io: dio[0m
+[0;33mW (227) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10537		24%
+IDLE1          	9806		22%
+IDLE0          	0		<1%
+ipc1           	32256		74%
+ipc0           	32117		74%
+
+[0;32mI (273) myTask2: Running[0m
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	14889		23%
+main           	10773		17%
+IDLE1          	27343		43%
+IDLE0          	2227		3%
+myTask2        	2463		3%
+ipc0           	32117		51%
+ipc1           	32256		51%
+
+[0;32mI (273) myTask1: Task1 State: 1[0m
+[0;32mI (303) myTask2: Task2 State: 0[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4200f6e6  PS      : 0x00060130  A0      : 0x82008834  A1      : 0x3fc967b0  
+A2      : 0x00000000  A3      : 0x3c02544c  A4      : 0x3c025474  A5      : 0x0000012f  
+A6      : 0x3c02544c  A7      : 0x00000000  A8      : 0x00000000  A9      : 0x3fc96760  
+A10     : 0x00000020  A11     : 0x3fc967d0  A12     : 0x3fc967b0  A13     : 0x0000000c  
+A14     : 0xb33fffff  A15     : 0x00060e23  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4200f6e3:0x3fc967b0 0x42008831:0x3fc967f0 0x42006143:0x3fc96870 0x4200de3e:0x3fc968a0
+
+
+
+
+ELF file SHA256: 62d5c8bb7
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a509
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (133) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (145) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (165) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  62d5c8bb7...[0m
+[0;32mI (178) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (205) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (210) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (215) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (224) spi_flash: flash io: dio[0m
+[0;33mW (227) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10537		24%
+IDLE1          	9806		22%
+IDLE0          	0		<1%
+ipc1           	32256		74%
+ipc0           	32117		74%
+
+[0;32mI (273) myTask2: Running[0m
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	14890		23%
+main           	10772		17%
+IDLE1          	27343		43%
+IDLE0          	2227		3%
+myTask2        	2463		3%
+ipc0           	32117		51%
+ipc1           	32256		51%
+
+[0;32mI (273) myTask1: Task1 State: 1[0m
+[0;32mI (303) myTask2: Task2 State: 0[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4200f6e6  PS      : 0x00060130  A0      : 0x82008834  A1      : 0x3fc967b0  
+A2      : 0x00000000  A3      : 0x3c02544c  A4      : 0x3c025474  A5      : 0x0000012f  
+A6      : 0x3c02544c  A7      : 0x00000000  A8      : 0x00000000  A9      : 0x3fc96760  
+A10     : 0x00000020  A11     : 0x3fc967d0  A12     : 0x3fc967b0  A13     : 0x0000000c  
+A14     : 0xb33fffff  A15     : 0x00060e23  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4200f6e3:0x3fc967b0 0x42008831:0x3fc967f0 0x42006143:0x3fc96870 0x4200de3e:0x3fc968a0
+
+
+
+
+ELF file SHA256: 62d5c8bb7
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a509
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (24) boot: Multicore bootloader[0m
+[0;32mI (24) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (34) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (38) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (46) boot: Partition Table:[0m
+[0;32mI (49) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (68) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (78) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (92) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (133) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (145) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (156) app_init: Application information:[0m
+[0;32mI (160) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (165) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  62d5c8bb7...[0m
+[0;32mI (178) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (205) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (210) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (215) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (224) spi_flash: flash io: dio[0m
+[0;33mW (227) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10537		24%
+IDLE1          	9806		22%
+IDLE0          	0		<1%
+ipc1           	32256		74%
+ipc0           	32117		74%
+
+[0;32mI (273) myTask2: Running[0m
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	14889		23%
+main           	10773		17%
+IDLE1          	27343		43%
+IDLE0          	2227		3%
+myTask2        	2463		3%
+ipc0           	32117		51%
+ipc1           	32256		51%
+
+[0;32mI (273) myTask1: Task1 State: 1[0m
+[0;32mI (303) myTask2: Task2 State: 0[0m
+Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+
+Core  0 register dump:
+PC      : 0x4200f6e6  PS      : 0x00060130  A0      : 0x82008834  A1      : 0x3fc967b0  
+A2      : 0x00000000  A3      : 0x3c02544c  A4      : 0x3c025474  A5      : 0x0000012f  
+A6      : 0x3c02544c  A7      : 0x00000000  A8      : 0x00000000  A9      : 0x3fc96760  
+A10     : 0x00000020  A11     : 0x3fc967d0  A12     : 0x3fc967b0  A13     : 0x0000000c  
+A14     : 0xb33fffff  A15     : 0x00060e23  SAR     : 0x00000004  EXCCAUSE: 0x0000001d  
+EXCVADDR: 0x00000000  LBEG    : 0x400570e8  LEND    : 0x400570f3  LCOUNT  : 0x00000000  
+
+
+Backtrace: 0x4200f6e3:0x3fc967b0 0x42008831:0x3fc967f0 0x42006143:0x3fc96870 0x4200de3e:0x3fc968a0
+
+
+
+
+ELF file SHA256: 62d5c8bb7
+
+Rebooting...
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037a509
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58

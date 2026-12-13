@@ -1,0 +1,8 @@
+Command: ninja all
+[1/4] cd /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build && /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/partition_table/partition-table.bin /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/02_delay_RTC.bin
+02_delay_RTC.bin binary size 0x28390 bytes. Smallest app partition is 0x100000 bytes. 0xd7c70 bytes (84%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader && /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader/bootloader.bin
+Bootloader binary size 0x5240 bytes. 0x2dc0 bytes (36%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'

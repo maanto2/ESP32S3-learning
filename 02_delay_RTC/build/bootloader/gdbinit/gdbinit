@@ -1,0 +1,2 @@
+source /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader/gdbinit/symbols
+source /home/robinhood/11_ESP32_Learning/00_Learning/02_delay_RTC/build/bootloader/gdbinit/connect

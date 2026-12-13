@@ -1,0 +1,1179 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/build/08_RTOS_Task_stack_usage.elf /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+--- esp-idf-monitor 1.10.0 on /dev/ttyACM0 115200
+--- Quit: Ctrl+T | Menu: Ctrl+G | Help: Ctrl+G followed by Ctrl+H
+--- NOTE: Loaded custom configuration from /home/robinhood/.config/esp-idf-monitor/esp-idf-monitor.cfg
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4200d905: uart_ll_get_txfifo_len at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hal_uart/esp32s3/include/hal/uart_ll.h:434(inlined by) panic_print_char_uart at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/panic.c:89
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+--- 0x4037a72e: spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:105(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x400570e8: memset in ROM
+--- 0x400570f3: memset in ROM
+--- 0x4037a72b: xt_utils_get_raw_core_id at /home/robinhood/.espressif/v6.0.1/esp-idf/components/xtensa/include/xt_utils.h:52(inlined by) spinlock_acquire at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_hw_support/include/spinlock.h:89(inlined by) xPortEnterCriticalTimeout at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:489
+--- 0x4037c50b: xPortEnterCriticalTimeoutSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:568(inlined by) vPortEnterCriticalSafe at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/include/freertos/portmacro.h:575(inlined by) multi_heap_internal_lock at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:171
+--- 0x4037c547: multi_heap_malloc_impl at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/multi_heap.c:215
+--- 0x40375d1d: aligned_or_unaligned_alloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:93
+--- 0x40375de5: heap_caps_aligned_alloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:180
+--- 0x40375e0d: heap_caps_malloc_base at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps_base.c:207
+--- 0x40375c24: heap_caps_malloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/heap/heap_caps.c:84
+--- 0x420061cf: pvPortMalloc at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/heap_idf.c:55
+--- 0x4200f962: xTaskCreatePinnedToCore at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/esp_additions/freertos_tasks_c_additions.h:229
+--- 0x4200878c: xTaskCreate at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/include/freertos/task.h:394(inlined by) app_main at /home/robinhood/11_ESP32_Learning/00_Learning/08_RTOS_Task_stack_usage/main/08_RTOS_Task_stack_usage.c:27
+--- 0x42006123: main_task at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/app_startup.c:199
+--- 0x4200dd92: vPortTaskWrapper at /home/robinhood/.espressif/v6.0.1/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c:143
+--- 0x4037a4fd: esp_restart_noos at /home/robinhood/.espressif/v6.0.1/esp-idf/components/esp_system/port/soc/esp32s3/system_internal.c:165
+--- 0x403c8700: _stext at ??:?
+--- 0x403c8908: call_start_cpu0 at /home/robinhood/.espressif/v6.0.1/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+

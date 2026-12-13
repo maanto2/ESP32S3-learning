@@ -1,0 +1,1420 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/09_CPU_time_runtime_stat.elf /home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42006b68
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 20:25:16[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=091bch ( 37308) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=000191e4 vaddr=3fc90100 size=030ach ( 12460) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c298 vaddr=40374000 size=03d80h ( 15744) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=103c8h ( 66504) map[0m
+[0;32mI (120) esp_image: segment 4: paddr=000303f0 vaddr=40377d80 size=082bch ( 33468) load[0m
+[0;32mI (128) esp_image: segment 5: paddr=000386b4 vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (134) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (134) boot: Disabling RNG early entropy source...[0m
+[0;32mI (146) cpu_start: Multicore app[0m
+[0;32mI (154) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (155) cpu_start: Pro cpu start user code[0m
+[0;32mI (155) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (157) app_init: Application information:[0m
+[0;32mI (161) app_init: Project name:     09_CPU_time_runtime_stat[0m
+[0;32mI (166) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 20:25:17[0m
+[0;32mI (174) app_init: ELF file SHA256:  3b3089c08...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (182) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (200) heap_init: At 3FC93F70 len 000557A0 (341 KiB): RAM[0m
+[0;32mI (206) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (211) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (216) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[0;32mI (263) myTask1: Running[0m
+[0;32mI (263) myTask1: Run Time Stats:[0m
+myTask1        	0		<1%
+main           	10537		24%
+IDLE1          	9806		22%
+IDLE0          	0		<1%
+ipc1           	32256		74%
+ipc0           	32117		74%
+
+[0;32mI (283) myTask1: Running[0m
+[0;32mI (283) myTask1: Run Time Stats:[0m
+myTask1        	15050		24%
+main           	10537		17%
+IDLE1          	19806		32%
+IDLE0          	0		<1%
+ipc0           	32117		53%
+ipc1           	32256		53%
+
+[0;32mI (303) myTask1: Running[0m
+[0;32mI (303) myTask1: Run Time Stats:[0m
+myTask1        	35186		43%
+main           	10537		13%
+IDLE1          	39806		49%
+IDLE0          	0		<1%
+ipc1           	32256		40%
+ipc0           	32117		39%
+
+[0;32mI (323) myTask1: Running[0m
+[0;32mI (323) myTask1: Run Time Stats:[0m
+myTask1        	55323		55%
+main           	10537		10%
+IDLE1          	59806		59%
+IDLE0          	0		<1%
+ipc0           	32117		31%
+ipc1           	32256		32%
+
+[0;32mI (343) myTask1: Running[0m
+[0;32mI (343) myTask1: Run Time Stats:[0m
+myTask1        	75460		62%
+main           	10537		8%
+IDLE1          	79806		66%
+IDLE0          	0		<1%
+ipc1           	32256		26%
+ipc0           	32117		26%
+
+[0;32mI (363) myTask1: Running[0m
+[0;32mI (363) myTask1: Run Time Stats:[0m
+myTask1        	95510		67%
+main           	10537		7%
+IDLE1          	99806		70%
+IDLE0          	0		<1%
+ipc0           	32117		22%
+ipc1           	32256		22%
+
+[0;32mI (383) myTask1: Running[0m
+[0;32mI (383) myTask1: Run Time Stats:[0m
+myTask1        	115560		71%
+main           	10537		6%
+IDLE1          	119806		74%
+IDLE0          	0		<1%
+ipc1           	32256		20%
+ipc0           	32117		19%
+
+[0;32mI (403) myTask1: Running[0m
+[0;32mI (403) myTask1: Run Time Stats:[0m
+myTask1        	135784		75%
+main           	10537		5%
+IDLE1          	139806		77%
+IDLE0          	0		<1%
+ipc0           	32117		17%
+ipc1           	32256		17%
+
+[0;32mI (423) myTask1: Running[0m
+[0;32mI (423) myTask1: Run Time Stats:[0m
+myTask1        	156007		77%
+main           	10537		5%
+IDLE1          	159806		79%
+IDLE0          	0		<1%
+ipc1           	32256		16%
+ipc0           	32117		15%
+
+[0;32mI (443) myTask1: Running[0m
+[0;32mI (443) myTask1: Run Time Stats:[0m
+myTask1        	176231		79%
+main           	10537		4%
+IDLE1          	179806		81%
+IDLE0          	0		<1%
+ipc0           	32117		14%
+ipc1           	32256		14%
+
+[0;32mI (463) myTask1: Running[0m
+[0;32mI (463) myTask1: Run Time Stats:[0m
+myTask1        	196455		81%
+main           	10537		4%
+IDLE1          	199806		82%
+IDLE0          	0		<1%
+ipc1           	32256		13%
+ipc0           	32117		13%
+
+[0;32mI (483) myTask1: Running[0m
+[0;32mI (483) myTask1: Run Time Stats:[0m
+myTask1        	216678		82%
+main           	10537		4%
+IDLE1          	219806		83%
+IDLE0          	0		<1%
+ipc0           	32117		12%
+ipc1           	32256		12%
+
+[0;32mI (503) myTask1: Running[0m
+[0;32mI (503) myTask1: Run Time Stats:[0m
+myTask1        	236902		83%
+main           	10537		3%
+IDLE1          	239806		85%
+IDLE0          	0		<1%
+ipc1           	32256		11%
+ipc0           	32117		11%
+
+[0;32mI (523) myTask1: Running[0m
+[0;32mI (523) myTask1: Run Time Stats:[0m
+myTask1        	257126		85%
+main           	10537		3%
+IDLE1          	269806		89%
+IDLE0          	0		<1%
+ipc0           	32117		10%
+ipc1           	32256		10%
+
+[0;32mI (543) myTask1: Running[0m
+[0;32mI (543) myTask1: Run Time Stats:[0m
+myTask1        	277349		85%
+main           	10537		3%
+IDLE1          	289806		89%
+IDLE0          	0		<1%
+ipc1           	32256		9%
+ipc0           	32117		9%
+
+[0;32mI (563) myTask1: Running[0m
+[0;32mI (563) myTask1: Run Time Stats:[0m
+myTask1        	297399		86%
+main           	10537		3%
+IDLE1          	309806		90%
+IDLE0          	0		<1%
+ipc0           	32117		9%
+ipc1           	32256		9%
+
+[0;32mI (583) myTask1: Running[0m
+[0;32mI (583) myTask1: Run Time Stats:[0m
+myTask1        	317450		87%
+main           	10537		2%
+IDLE1          	329806		90%
+IDLE0          	0		<1%
+ipc1           	32256		8%
+ipc0           	32117		8%
+
+[0;32mI (603) myTask1: Running[0m
+[0;32mI (603) myTask1: Run Time Stats:[0m
+myTask1        	337500		88%
+main           	10537		2%
+IDLE1          	349806		91%
+IDLE0          	0		<1%
+ipc0           	32117		8%
+ipc1           	32256		8%
+
+[0;32mI (623) myTask1: Running[0m
+[0;32mI (623) myTask1: Run Time Stats:[0m
+myTask1        	357550		88%
+main           	10537		2%
+IDLE1          	369806		91%
+IDLE0          	0		<1%
+ipc1           	32256		8%
+ipc0           	32117		7%
+
+[0;32mI (643) myTask1: Running[0m
+[0;32mI (643) myTask1: Run Time Stats:[0m
+myTask1        	377600		89%
+main           	10537		2%
+IDLE1          	389806		92%
+IDLE0          	0		<1%
+ipc0           	32117		7%
+ipc1           	32256		7%
+
+[0;32mI (663) myTask1: Running[0m
+[0;32mI (663) myTask1: Run Time Stats:[0m
+myTask1        	397650		89%
+main           	10537		2%
+IDLE1          	409806		92%
+IDLE0          	0		<1%
+ipc1           	32256		7%
+ipc0           	32117		7%
+
+[0;32mI (683) myTask1: Running[0m
+[0;32mI (683) myTask1: Run Time Stats:[0m
+myTask1        	417700		90%
+main           	10537		2%
+IDLE1          	429806		92%
+IDLE0          	0		<1%
+ipc0           	32117		6%
+ipc1           	32256		6%
+
+[0;32mI (703) myTask1: Running[0m
+[0;32mI (703) myTask1: Run Time Stats:[0m
+myTask1        	437750		90%
+main           	10537		2%
+IDLE1          	449806		93%
+IDLE0          	0		<1%
+ipc1           	32256		6%
+ipc0           	32117		6%
+
+[0;32mI (723) myTask1: Running[0m
+[0;32mI (723) myTask1: Run Time Stats:[0m
+myTask1        	457800		91%
+main           	10537		2%
+IDLE1          	469806		93%
+IDLE0          	0		<1%
+ipc0           	32117		6%
+ipc1           	32256		6%
+
+[0;32mI (743) myTask1: Running[0m
+[0;32mI (743) myTask1: Run Time Stats:[0m
+myTask1        	477850		91%
+main           	10537		2%
+IDLE1          	489806		93%
+IDLE0          	0		<1%
+ipc1           	32256		6%
+ipc0           	32117		6%
+
+[0;32mI (763) myTask1: Running[0m
+[0;32mI (763) myTask1: Run Time Stats:[0m
+myTask1        	497900		91%
+main           	10537		1%
+IDLE1          	509806		93%
+IDLE0          	0		<1%
+ipc0           	32117		5%
+ipc1           	32256		5%
+
+[0;32mI (783) myTask1: Running[0m
+[0;32mI (783) myTask1: Run Time Stats:[0m
+myTask1        	517950		91%
+main           	10537		1%
+IDLE1          	529806		94%
+IDLE0          	0		<1%
+ipc1           	32256		5%
+ipc0           	32117		5%
+
+[0;32mI (803) myTask1: Running[0m
+[0;32mI (803) myTask1: Run Time Stats:[0m
+myTask1        	538000		92%
+main           	10537		1%
+IDLE1          	549806		94%
+IDLE0          	0		<1%
+ipc0           	32117		5%
+ipc1           	32256		5%
+
+[0;32mI (823) myTask1: Running[0m
+[0;32mI (823) myTask1: Run Time Stats:[0m
+myTask1        	558051		92%
+main           	10537		1%
+IDLE1          	569806		94%
+IDLE0          	0		<1%
+ipc1           	32256		5%
+ipc0           	32117		5%
+
+[0;32mI (843) myTask1: Running[0m
+[0;32mI (843) myTask1: Run Time Stats:[0m
+myTask1        	578101		92%
+main           	10537		1%
+IDLE1          	589806		94%
+IDLE0          	0		<1%
+ipc0           	32117		5%
+ipc1           	32256		5%
+
+[0;32mI (863) myTask1: Running[0m
+[0;32mI (863) myTask1: Run Time Stats:[0m
+myTask1        	598151		92%
+main           	10537		1%
+IDLE1          	609806		94%
+IDLE0          	0		<1%
+ipc1           	32256		5%
+ipc0           	32117		4%
+
+[0;32mI (883) myTask1: Running[0m
+[0;32mI (883) myTask1: Run Time Stats:[0m
+myTask1        	618201		93%
+main           	10537		1%
+IDLE1          	629806		94%
+IDLE0          	0		<1%
+ipc0           	32117		4%
+ipc1           	32256		4%
+
+[0;32mI (903) myTask1: Running[0m
+[0;32mI (903) myTask1: Run Time Stats:[0m
+myTask1        	638251		93%
+main           	10537		1%
+IDLE1          	649806		95%
+IDLE0          	0		<1%
+ipc1           	32256		4%
+ipc0           	32117		4%
+
+[0;32mI (923) myTask1: Running[0m
+[0;32mI (923) myTask1: Run Time Stats:[0m
+myTask1        	658301		93%
+main           	10537		1%
+IDLE1          	669806		95%
+IDLE0          	0		<1%
+ipc0           	32117		4%
+ipc1           	32256		4%
+
+[0;32mI (943) myTask1: Running[0m
+[0;32mI (943) myTask1: Run Time Stats:[0m
+myTask1        	678351		93%
+main           	10537		1%
+IDLE1          	689806		95%
+IDLE0          	0		<1%
+ipc1           	32256		4%
+ipc0           	32117		4%
+
+[0;32mI (963) myTask1: Running[0m
+[0;32mI (963) myTask1: Run Time Stats:[0m
+myTask1        	698401		93%
+main           	10537		1%
+IDLE1          	709806		95%
+IDLE0          	0		<1%
+ipc0           	32117		4%
+ipc1           	32256		4%
+
+[0;32mI (983) myTask1: Running[0m
+[0;32mI (983) myTask1: Run Time Stats:[0m
+myTask1        	718451		94%
+main           	10537		1%
+IDLE1          	729806		95%
+IDLE0          	0		<1%
+ipc1           	32256		4%
+ipc0           	32117		4%
+
+[0;32mI (1003) myTask1: Running[0m
+[0;32mI (1003) myTask1: Run Time Stats:[0m
+myTask1        	738501		94%
+main           	10537		1%
+IDLE1          	749806		95%
+IDLE0          	0		<1%
+ipc0           	32117		4%
+ipc1           	32256		4%
+
+[0;32mI (1023) myTask1: Running[0m
+[0;32mI (1023) myTask1: Run Time Stats:[0m
+myTask1        	758725		94%
+main           	10537		1%
+IDLE1          	769806		95%
+IDLE0          	0		<1%
+ipc1           	32256		4%
+ipc0           	32117		3%
+
+[0;32mI (1043) myTask1: Running[0m
+[0;32mI (1043) myTask1: Run Time Stats:[0m
+myTask1        	778949		94%
+main           	10537		1%
+IDLE1          	789806		95%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1063) myTask1: Running[0m
+[0;32mI (1063) myTask1: Run Time Stats:[0m
+myTask1        	799172		94%
+main           	10537		1%
+IDLE1          	809806		95%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1083) myTask1: Running[0m
+[0;32mI (1083) myTask1: Run Time Stats:[0m
+myTask1        	819396		94%
+main           	10537		1%
+IDLE1          	829807		95%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1103) myTask1: Running[0m
+[0;32mI (1103) myTask1: Run Time Stats:[0m
+myTask1        	839620		94%
+main           	10537		1%
+IDLE1          	849806		96%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1123) myTask1: Running[0m
+[0;32mI (1123) myTask1: Run Time Stats:[0m
+myTask1        	859843		94%
+main           	10537		1%
+IDLE1          	869806		96%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1143) myTask1: Running[0m
+[0;32mI (1143) myTask1: Run Time Stats:[0m
+myTask1        	880067		95%
+main           	10537		1%
+IDLE1          	889806		96%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1163) myTask1: Running[0m
+[0;32mI (1163) myTask1: Run Time Stats:[0m
+myTask1        	900291		95%
+main           	10537		1%
+IDLE1          	909806		96%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1183) myTask1: Running[0m
+[0;32mI (1183) myTask1: Run Time Stats:[0m
+myTask1        	920514		95%
+main           	10537		1%
+IDLE1          	929806		96%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1203) myTask1: Running[0m
+[0;32mI (1203) myTask1: Run Time Stats:[0m
+myTask1        	940738		95%
+main           	10537		1%
+IDLE1          	949806		96%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1223) myTask1: Running[0m
+[0;32mI (1223) myTask1: Run Time Stats:[0m
+myTask1        	960962		95%
+main           	10537		1%
+IDLE1          	969806		96%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1243) myTask1: Running[0m
+[0;32mI (1243) myTask1: Run Time Stats:[0m
+myTask1        	981185		95%
+main           	10537		1%
+IDLE1          	989806		96%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1263) myTask1: Running[0m
+[0;32mI (1263) myTask1: Run Time Stats:[0m
+myTask1        	1001409		95%
+main           	10537		1%
+IDLE1          	1009806		96%
+IDLE0          	0		<1%
+ipc1           	32256		3%
+ipc0           	32117		3%
+
+[0;32mI (1283) myTask1: Running[0m
+[0;32mI (1293) myTask1: Run Time Stats:[0m
+myTask1        	1021806		95%
+main           	10537		<1%
+IDLE1          	1029806		96%
+IDLE0          	0		<1%
+ipc0           	32117		3%
+ipc1           	32256		3%
+
+[0;32mI (1303) myTask1: Running[0m
+[0;32mI (1313) myTask1: Run Time Stats:[0m
+myTask1        	1042290		95%
+main           	10537		<1%
+IDLE1          	1049806		96%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1323) myTask1: Running[0m
+[0;32mI (1333) myTask1: Run Time Stats:[0m
+myTask1        	1062774		95%
+main           	10537		<1%
+IDLE1          	1069806		96%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1343) myTask1: Running[0m
+[0;32mI (1353) myTask1: Run Time Stats:[0m
+myTask1        	1083258		95%
+main           	10537		<1%
+IDLE1          	1089806		96%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1363) myTask1: Running[0m
+[0;32mI (1373) myTask1: Run Time Stats:[0m
+myTask1        	1103742		96%
+main           	10537		<1%
+IDLE1          	1109806		96%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1383) myTask1: Running[0m
+[0;32mI (1393) myTask1: Run Time Stats:[0m
+myTask1        	1124226		96%
+main           	10537		<1%
+IDLE1          	1129806		96%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1413) myTask1: Running[0m
+[0;32mI (1413) myTask1: Run Time Stats:[0m
+myTask1        	1144711		96%
+main           	10537		<1%
+IDLE1          	1149806		96%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1433) myTask1: Running[0m
+[0;32mI (1433) myTask1: Run Time Stats:[0m
+myTask1        	1165195		96%
+main           	10537		<1%
+IDLE1          	1169806		96%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1453) myTask1: Running[0m
+[0;32mI (1453) myTask1: Run Time Stats:[0m
+myTask1        	1185679		96%
+main           	10537		<1%
+IDLE1          	1189806		96%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1473) myTask1: Running[0m
+[0;32mI (1473) myTask1: Run Time Stats:[0m
+myTask1        	1206163		96%
+main           	10537		<1%
+IDLE1          	1209806		96%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1493) myTask1: Running[0m
+[0;32mI (1493) myTask1: Run Time Stats:[0m
+myTask1        	1226647		96%
+main           	10537		<1%
+IDLE1          	1229806		96%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1513) myTask1: Running[0m
+[0;32mI (1513) myTask1: Run Time Stats:[0m
+myTask1        	1247131		96%
+main           	10537		<1%
+IDLE1          	1259806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1533) myTask1: Running[0m
+[0;32mI (1533) myTask1: Run Time Stats:[0m
+myTask1        	1267615		96%
+main           	10537		<1%
+IDLE1          	1279806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1553) myTask1: Running[0m
+[0;32mI (1553) myTask1: Run Time Stats:[0m
+myTask1        	1288099		96%
+main           	10537		<1%
+IDLE1          	1299806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1573) myTask1: Running[0m
+[0;32mI (1573) myTask1: Run Time Stats:[0m
+myTask1        	1308583		96%
+main           	10537		<1%
+IDLE1          	1319806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1593) myTask1: Running[0m
+[0;32mI (1593) myTask1: Run Time Stats:[0m
+myTask1        	1329067		96%
+main           	10537		<1%
+IDLE1          	1339806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1613) myTask1: Running[0m
+[0;32mI (1613) myTask1: Run Time Stats:[0m
+myTask1        	1349551		96%
+main           	10537		<1%
+IDLE1          	1359806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1633) myTask1: Running[0m
+[0;32mI (1633) myTask1: Run Time Stats:[0m
+myTask1        	1370035		96%
+main           	10537		<1%
+IDLE1          	1379806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1653) myTask1: Running[0m
+[0;32mI (1653) myTask1: Run Time Stats:[0m
+myTask1        	1390519		96%
+main           	10537		<1%
+IDLE1          	1399806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1673) myTask1: Running[0m
+[0;32mI (1673) myTask1: Run Time Stats:[0m
+myTask1        	1411003		96%
+main           	10537		<1%
+IDLE1          	1419806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1693) myTask1: Running[0m
+[0;32mI (1693) myTask1: Run Time Stats:[0m
+myTask1        	1431487		96%
+main           	10537		<1%
+IDLE1          	1439806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1713) myTask1: Running[0m
+[0;32mI (1723) myTask1: Run Time Stats:[0m
+myTask1        	1451971		96%
+main           	10537		<1%
+IDLE1          	1459806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1733) myTask1: Running[0m
+[0;32mI (1743) myTask1: Run Time Stats:[0m
+myTask1        	1472456		97%
+main           	10537		<1%
+IDLE1          	1479806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1753) myTask1: Running[0m
+[0;32mI (1763) myTask1: Run Time Stats:[0m
+myTask1        	1492940		97%
+main           	10537		<1%
+IDLE1          	1499806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1773) myTask1: Running[0m
+[0;32mI (1783) myTask1: Run Time Stats:[0m
+myTask1        	1513424		97%
+main           	10537		<1%
+IDLE1          	1519806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1793) myTask1: Running[0m
+[0;32mI (1803) myTask1: Run Time Stats:[0m
+myTask1        	1533908		97%
+main           	10537		<1%
+IDLE1          	1539806		97%
+IDLE0          	0		<1%
+ipc1           	32256		2%
+ipc0           	32117		2%
+
+[0;32mI (1813) myTask1: Running[0m
+[0;32mI (1823) myTask1: Run Time Stats:[0m
+myTask1        	1554392		97%
+main           	10537		<1%
+IDLE1          	1559806		97%
+IDLE0          	0		<1%
+ipc0           	32117		2%
+ipc1           	32256		2%
+
+[0;32mI (1843) myTask1: Running[0m
+[0;32mI (1843) myTask1: Run Time Stats:[0m
+myTask1        	1574876		97%
+main           	10537		<1%
+IDLE1          	1579806		97%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (1863) myTask1: Running[0m
+[0;32mI (1863) myTask1: Run Time Stats:[0m
+myTask1        	1595360		97%
+main           	10537		<1%
+IDLE1          	1599806		97%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (1883) myTask1: Running[0m
+[0;32mI (1883) myTask1: Run Time Stats:[0m
+myTask1        	1615844		97%
+main           	10537		<1%
+IDLE1          	1619806		97%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (1903) myTask1: Running[0m
+[0;32mI (1903) myTask1: Run Time Stats:[0m
+myTask1        	1636328		97%
+main           	10537		<1%
+IDLE1          	1639806		97%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (1923) myTask1: Running[0m
+[0;32mI (1923) myTask1: Run Time Stats:[0m
+myTask1        	1656812		97%
+main           	10537		<1%
+IDLE1          	1659806		97%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (1943) myTask1: Running[0m
+[0;32mI (1943) myTask1: Run Time Stats:[0m
+myTask1        	1677296		97%
+main           	10537		<1%
+IDLE1          	1689806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (1963) myTask1: Running[0m
+[0;32mI (1963) myTask1: Run Time Stats:[0m
+myTask1        	1697780		97%
+main           	10537		<1%
+IDLE1          	1709806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (1983) myTask1: Running[0m
+[0;32mI (1983) myTask1: Run Time Stats:[0m
+myTask1        	1718264		97%
+main           	10537		<1%
+IDLE1          	1729806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2003) myTask1: Running[0m
+[0;32mI (2003) myTask1: Run Time Stats:[0m
+myTask1        	1738748		97%
+main           	10537		<1%
+IDLE1          	1749806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2023) myTask1: Running[0m
+[0;32mI (2023) myTask1: Run Time Stats:[0m
+myTask1        	1759232		97%
+main           	10537		<1%
+IDLE1          	1769806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2043) myTask1: Running[0m
+[0;32mI (2043) myTask1: Run Time Stats:[0m
+myTask1        	1779716		97%
+main           	10537		<1%
+IDLE1          	1789806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2063) myTask1: Running[0m
+[0;32mI (2063) myTask1: Run Time Stats:[0m
+myTask1        	1800200		97%
+main           	10537		<1%
+IDLE1          	1809806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2083) myTask1: Running[0m
+[0;32mI (2083) myTask1: Run Time Stats:[0m
+myTask1        	1820685		97%
+main           	10537		<1%
+IDLE1          	1829806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2103) myTask1: Running[0m
+[0;32mI (2103) myTask1: Run Time Stats:[0m
+myTask1        	1841169		97%
+main           	10537		<1%
+IDLE1          	1849806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2123) myTask1: Running[0m
+[0;32mI (2133) myTask1: Run Time Stats:[0m
+myTask1        	1861653		97%
+main           	10537		<1%
+IDLE1          	1869806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2143) myTask1: Running[0m
+[0;32mI (2153) myTask1: Run Time Stats:[0m
+myTask1        	1882137		97%
+main           	10537		<1%
+IDLE1          	1889806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2163) myTask1: Running[0m
+[0;32mI (2173) myTask1: Run Time Stats:[0m
+myTask1        	1902621		97%
+main           	10537		<1%
+IDLE1          	1909806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2183) myTask1: Running[0m
+[0;32mI (2193) myTask1: Run Time Stats:[0m
+myTask1        	1923105		97%
+main           	10537		<1%
+IDLE1          	1929806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2203) myTask1: Running[0m
+[0;32mI (2213) myTask1: Run Time Stats:[0m
+myTask1        	1943589		97%
+main           	10537		<1%
+IDLE1          	1949806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2223) myTask1: Running[0m
+[0;32mI (2233) myTask1: Run Time Stats:[0m
+myTask1        	1964073		97%
+main           	10537		<1%
+IDLE1          	1969806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2253) myTask1: Running[0m
+[0;32mI (2253) myTask1: Run Time Stats:[0m
+myTask1        	1984557		97%
+main           	10537		<1%
+IDLE1          	1989806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2273) myTask1: Running[0m
+[0;32mI (2273) myTask1: Run Time Stats:[0m
+myTask1        	2005041		97%
+main           	10537		<1%
+IDLE1          	2009806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2293) myTask1: Running[0m
+[0;32mI (2293) myTask1: Run Time Stats:[0m
+myTask1        	2025525		97%
+main           	10537		<1%
+IDLE1          	2029806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2313) myTask1: Running[0m
+[0;32mI (2313) myTask1: Run Time Stats:[0m
+myTask1        	2046009		97%
+main           	10537		<1%
+IDLE1          	2049806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2333) myTask1: Running[0m
+[0;32mI (2333) myTask1: Run Time Stats:[0m
+myTask1        	2066493		97%
+main           	10537		<1%
+IDLE1          	2069806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2353) myTask1: Running[0m
+[0;32mI (2353) myTask1: Run Time Stats:[0m
+myTask1        	2086977		97%
+main           	10537		<1%
+IDLE1          	2089806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2373) myTask1: Running[0m
+[0;32mI (2373) myTask1: Run Time Stats:[0m
+myTask1        	2107462		97%
+main           	10537		<1%
+IDLE1          	2119806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2393) myTask1: Running[0m
+[0;32mI (2393) myTask1: Run Time Stats:[0m
+myTask1        	2127946		97%
+main           	10537		<1%
+IDLE1          	2139806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2413) myTask1: Running[0m
+[0;32mI (2413) myTask1: Run Time Stats:[0m
+myTask1        	2148430		97%
+main           	10537		<1%
+IDLE1          	2159806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2433) myTask1: Running[0m
+[0;32mI (2433) myTask1: Run Time Stats:[0m
+myTask1        	2168914		97%
+main           	10537		<1%
+IDLE1          	2179806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2453) myTask1: Running[0m
+[0;32mI (2453) myTask1: Run Time Stats:[0m
+myTask1        	2189398		97%
+main           	10537		<1%
+IDLE1          	2199807		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2473) myTask1: Running[0m
+[0;32mI (2473) myTask1: Run Time Stats:[0m
+myTask1        	2209882		97%
+main           	10537		<1%
+IDLE1          	2219806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2493) myTask1: Running[0m
+[0;32mI (2493) myTask1: Run Time Stats:[0m
+myTask1        	2230366		98%
+main           	10537		<1%
+IDLE1          	2239806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2513) myTask1: Running[0m
+[0;32mI (2513) myTask1: Run Time Stats:[0m
+myTask1        	2250850		98%
+main           	10537		<1%
+IDLE1          	2259806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2533) myTask1: Running[0m
+[0;32mI (2533) myTask1: Run Time Stats:[0m
+myTask1        	2271334		98%
+main           	10537		<1%
+IDLE1          	2279806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2553) myTask1: Running[0m
+[0;32mI (2563) myTask1: Run Time Stats:[0m
+myTask1        	2291818		98%
+main           	10537		<1%
+IDLE1          	2299806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2573) myTask1: Running[0m
+[0;32mI (2583) myTask1: Run Time Stats:[0m
+myTask1        	2312302		98%
+main           	10537		<1%
+IDLE1          	2319806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2593) myTask1: Running[0m
+[0;32mI (2603) myTask1: Run Time Stats:[0m
+myTask1        	2332786		98%
+main           	10537		<1%
+IDLE1          	2339806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2613) myTask1: Running[0m
+[0;32mI (2623) myTask1: Run Time Stats:[0m
+myTask1        	2353270		98%
+main           	10537		<1%
+IDLE1          	2359806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2633) myTask1: Running[0m
+[0;32mI (2643) myTask1: Run Time Stats:[0m
+myTask1        	2373754		98%
+main           	10537		<1%
+IDLE1          	2379806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2653) myTask1: Running[0m
+[0;32mI (2663) myTask1: Run Time Stats:[0m
+myTask1        	2394238		98%
+main           	10537		<1%
+IDLE1          	2399806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2683) myTask1: Running[0m
+[0;32mI (2683) myTask1: Run Time Stats:[0m
+myTask1        	2414722		98%
+main           	10537		<1%
+IDLE1          	2419806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2703) myTask1: Running[0m
+[0;32mI (2703) myTask1: Run Time Stats:[0m
+myTask1        	2435207		98%
+main           	10537		<1%
+IDLE1          	2439806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2723) myTask1: Running[0m
+[0;32mI (2723) myTask1: Run Time Stats:[0m
+myTask1        	2455691		98%
+main           	10537		<1%
+IDLE1          	2459806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2743) myTask1: Running[0m
+[0;32mI (2743) myTask1: Run Time Stats:[0m
+myTask1        	2476175		98%
+main           	10537		<1%
+IDLE1          	2479806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2763) myTask1: Running[0m
+[0;32mI (2763) myTask1: Run Time Stats:[0m
+myTask1        	2496659		98%
+main           	10537		<1%
+IDLE1          	2499806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2783) myTask1: Running[0m
+[0;32mI (2783) myTask1: Run Time Stats:[0m
+myTask1        	2517143		98%
+main           	10537		<1%
+IDLE1          	2529806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2803) myTask1: Running[0m
+[0;32mI (2803) myTask1: Run Time Stats:[0m
+myTask1        	2537627		98%
+main           	10537		<1%
+IDLE1          	2549806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2823) myTask1: Running[0m
+[0;32mI (2823) myTask1: Run Time Stats:[0m
+myTask1        	2558111		98%
+main           	10537		<1%
+IDLE1          	2569806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2843) myTask1: Running[0m
+[0;32mI (2843) myTask1: Run Time Stats:[0m
+myTask1        	2578595		98%
+main           	10537		<1%
+IDLE1          	2589806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2863) myTask1: Running[0m
+[0;32mI (2863) myTask1: Run Time Stats:[0m
+myTask1        	2599079		98%
+main           	10537		<1%
+IDLE1          	2609806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2883) myTask1: Running[0m
+[0;32mI (2883) myTask1: Run Time Stats:[0m
+myTask1        	2619563		98%
+main           	10537		<1%
+IDLE1          	2629807		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2903) myTask1: Running[0m
+[0;32mI (2903) myTask1: Run Time Stats:[0m
+myTask1        	2640047		98%
+main           	10537		<1%
+IDLE1          	2649806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2923) myTask1: Running[0m
+[0;32mI (2923) myTask1: Run Time Stats:[0m
+myTask1        	2660531		98%
+main           	10537		<1%
+IDLE1          	2669806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2943) myTask1: Running[0m
+[0;32mI (2943) myTask1: Run Time Stats:[0m
+myTask1        	2681015		98%
+main           	10537		<1%
+IDLE1          	2689806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (2963) myTask1: Running[0m
+[0;32mI (2963) myTask1: Run Time Stats:[0m
+myTask1        	2701499		98%
+main           	10537		<1%
+IDLE1          	2709806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (2983) myTask1: Running[0m
+[0;32mI (2993) myTask1: Run Time Stats:[0m
+myTask1        	2721983		98%
+main           	10537		<1%
+IDLE1          	2729806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3003) myTask1: Running[0m
+[0;32mI (3013) myTask1: Run Time Stats:[0m
+myTask1        	2742467		98%
+main           	10537		<1%
+IDLE1          	2749806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3023) myTask1: Running[0m
+[0;32mI (3033) myTask1: Run Time Stats:[0m
+myTask1        	2762951		98%
+main           	10537		<1%
+IDLE1          	2769806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3043) myTask1: Running[0m
+[0;32mI (3053) myTask1: Run Time Stats:[0m
+myTask1        	2783436		98%
+main           	10537		<1%
+IDLE1          	2789806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3063) myTask1: Running[0m
+[0;32mI (3073) myTask1: Run Time Stats:[0m
+myTask1        	2803920		98%
+main           	10537		<1%
+IDLE1          	2809806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3093) myTask1: Running[0m
+[0;32mI (3093) myTask1: Run Time Stats:[0m
+myTask1        	2824415		98%
+main           	10537		<1%
+IDLE1          	2829806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3113) myTask1: Running[0m
+[0;32mI (3113) myTask1: Run Time Stats:[0m
+myTask1        	2844888		98%
+main           	10537		<1%
+IDLE1          	2849806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3133) myTask1: Running[0m
+[0;32mI (3133) myTask1: Run Time Stats:[0m
+myTask1        	2865372		98%
+main           	10537		<1%
+IDLE1          	2869806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3153) myTask1: Running[0m
+[0;32mI (3153) myTask1: Run Time Stats:[0m
+myTask1        	2885856		98%
+main           	10537		<1%
+IDLE1          	2889806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3173) myTask1: Running[0m
+[0;32mI (3173) myTask1: Run Time Stats:[0m
+myTask1        	2906340		98%
+main           	10537		<1%
+IDLE1          	2909806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3193) myTask1: Running[0m
+[0;32mI (3193) myTask1: Run Time Stats:[0m
+myTask1        	2926824		98%
+main           	10537		<1%
+IDLE1          	2929806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3213) myTask1: Running[0m
+[0;32mI (3213) myTask1: Run Time Stats:[0m
+myTask1        	2947308		98%
+main           	10537		<1%
+IDLE1          	2959806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3233) myTask1: Running[0m
+[0;32mI (3233) myTask1: Run Time Stats:[0m
+myTask1        	2967792		98%
+main           	10537		<1%
+IDLE1          	2979806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3253) myTask1: Running[0m
+[0;32mI (3253) myTask1: Run Time Stats:[0m
+myTask1        	2988276		98%
+main           	10537		<1%
+IDLE1          	2999806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3273) myTask1: Running[0m
+[0;32mI (3273) myTask1: Run Time Stats:[0m
+myTask1        	3008760		98%
+main           	10537		<1%
+IDLE1          	3019806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3293) myTask1: Running[0m
+[0;32mI (3293) myTask1: Run Time Stats:[0m
+myTask1        	3029244		98%
+main           	10537		<1%
+IDLE1          	3039806		98%
+IDLE0          	0		<1%
+ipc0           	32117		1%
+ipc1           	32256		1%
+
+[0;32mI (3313) myTask1: Running[0m
+[0;32mI (3313) myTask1: Run Time Stats:[0m
+myTask1        	3049728		98%
+main           	10537		<1%
+IDLE1          	3059806		98%
+IDLE0          	0		<1%
+ipc1           	32256		1%
+ipc0           	32117		1%
+
+[0;32mI (3333) myTask1: Running[0m
+[0;32mI (3333) myTask1: Run Time Stats:[0m

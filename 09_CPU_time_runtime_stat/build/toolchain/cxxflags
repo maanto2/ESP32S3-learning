@@ -1,0 +1,6 @@
+-mlongcalls
+-fno-builtin-memcpy
+-fno-builtin-memset
+-fno-builtin-bzero
+"-specs=/home/robinhood/11_ESP32_Learning/00_Learning/09_CPU_time_runtime_stat/build/specs/picolibc.specs"
+-fno-rtti

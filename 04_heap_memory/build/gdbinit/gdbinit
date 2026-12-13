@@ -1,0 +1,2 @@
+source /home/robinhood/11_ESP32_Learning/00_Learning/04_heap_memory/build/gdbinit/symbols
+source /home/robinhood/11_ESP32_Learning/00_Learning/04_heap_memory/build/gdbinit/connect

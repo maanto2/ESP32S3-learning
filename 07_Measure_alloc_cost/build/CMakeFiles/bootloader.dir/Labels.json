@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/robinhood/11_ESP32_Learning/00_Learning/07_Measure_alloc_cost/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

@@ -1,0 +1,2 @@
+source /home/robinhood/11_ESP32_Learning/00_Learning/05_SRAM_cap/build/gdbinit/symbols
+source /home/robinhood/11_ESP32_Learning/00_Learning/05_SRAM_cap/build/gdbinit/connect

@@ -1,0 +1,109 @@
+Command: /home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python /home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32s3-elf- --target esp32s3 --revision 0 /home/robinhood/11_ESP32_Learning/00_Learning/03_intern_temp/build/03_intern_temp.elf /home/robinhood/11_ESP32_Learning/00_Learning/03_intern_temp/build/bootloader/bootloader.elf -m '/home/robinhood/.espressif/tools/python/v6.0.1/venv/bin/python' '/home/robinhood/.espressif/v6.0.1/esp-idf/tools/idf.py' '-p' '/dev/ttyACM0'
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 sizeESP-ROM:esp32s3-20210327[0m
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037c26d
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8908
+[0;32mI (24) boot: ESP-IDF v6.0.1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec 12 2026 06:48:23[0m
+[0;32mI (25) boot: Multicore bootloader[0m
+[0;32mI (25) boot: chip revision: v0.2[0m
+[0;32mI (27) boot: efuse block revision: v1.3[0m
+[0;32mI (31) boot.esp32s3: Boot SPI Speed : 80MHz[0m
+[0;32mI (35) boot.esp32s3: SPI Mode       : DIO[0m
+[0;32mI (39) boot.esp32s3: SPI Flash Size : 2MB[0m
+[0;32mI (42) boot: Enabling RNG early entropy source...[0m
+[0;32mI (47) boot: Partition Table:[0m
+[0;32mI (50) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (69) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (75) boot: End of partition table[0m
+[0;32mI (79) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=097f4h ( 38900) map[0m
+[0;32mI (93) esp_image: segment 1: paddr=0001981c vaddr=3fc90100 size=030cch ( 12492) load[0m
+[0;32mI (96) esp_image: segment 2: paddr=0001c8f0 vaddr=40374000 size=03728h ( 14120) load[0m
+[0;32mI (104) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=10ca4h ( 68772) map[0m
+[0;32mI (121) esp_image: segment 4: paddr=00030ccc vaddr=40377728 size=08958h ( 35160) load[0m
+[0;32mI (129) esp_image: segment 5: paddr=0003962c vaddr=50000000 size=00024h (    36) load[0m
+[0;32mI (135) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (135) boot: Disabling RNG early entropy source...[0m
+[0;32mI (147) cpu_start: Multicore app[0m
+[0;32mI (155) cpu_start: GPIO 44 and 43 are used as console UART I/O pins[0m
+[0;32mI (156) cpu_start: Pro cpu start user code[0m
+[0;32mI (156) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (158) app_init: Application information:[0m
+[0;32mI (161) app_init: Project name:     03_intern_temp[0m
+[0;32mI (166) app_init: App version:      1[0m
+[0;32mI (169) app_init: Compile time:     Dec 12 2026 06:48:20[0m
+[0;32mI (174) app_init: ELF file SHA256:  52083b958...[0m
+[0;32mI (179) app_init: ESP-IDF:          v6.0.1[0m
+[0;32mI (183) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (186) efuse_init: Max chip rev:     v0.99 [0m
+[0;32mI (190) efuse_init: Chip rev:         v0.2[0m
+[0;32mI (194) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (201) heap_init: At 3FC93B90 len 00055B80 (342 KiB): RAM[0m
+[0;32mI (206) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM[0m
+[0;32mI (211) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM[0m
+[0;32mI (216) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM[0m
+[0;32mI (222) spi_flash: detected chip: boya[0m
+[0;32mI (225) spi_flash: flash io: dio[0m
+[0;33mW (228) spi_flash: Detected size(16384k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (240) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (246) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (253) main_task: Started on CPU0[0m
+[0;32mI (263) main_task: Calling app_main()[0m
+[1;31mE (5263) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (5263) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (5263) task_wdt: Tasks currently running:[0m
+[1;31mE (5263) task_wdt: CPU 0: busy_task[0m
+[1;31mE (5263) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (5263) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200AB1E:0x3FC913D0 0x4200AF30:0x3FC913F0 0x40376E0D:0x3FC91420 0x40376915:0x3FCEA0A0 0x4200897C:0x3FCEA0C0 0x4200EAA2:0x3FCEA0E0
+
+[1;31mE (10263) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (10263) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (10263) task_wdt: Tasks currently running:[0m
+[1;31mE (10263) task_wdt: CPU 0: busy_task[0m
+[1;31mE (10263) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (10263) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200AB1E:0x3FC913D0 0x4200AF30:0x3FC913F0 0x40376E0D:0x3FC91420 0x40376915:0x3FCEA0A0 0x4200897C:0x3FCEA0C0 0x4200EAA2:0x3FCEA0E0
+
+[1;31mE (15263) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (15263) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (15263) task_wdt: Tasks currently running:[0m
+[1;31mE (15263) task_wdt: CPU 0: busy_task[0m
+[1;31mE (15263) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (15263) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200AB1E:0x3FC913D0 0x4200AF30:0x3FC913F0 0x40376E0D:0x3FC91420 0x40376915:0x3FCEA0A0 0x4200897C:0x3FCEA0C0 0x4200EAA2:0x3FCEA0E0
+
+[1;31mE (20263) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (20263) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (20263) task_wdt: Tasks currently running:[0m
+[1;31mE (20263) task_wdt: CPU 0: busy_task[0m
+[1;31mE (20263) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (20263) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200AB1E:0x3FC913D0 0x4200AF30:0x3FC913F0 0x40376E0D:0x3FC91420 0x40376915:0x3FCEA0A0 0x4200897C:0x3FCEA0C0 0x4200EAA2:0x3FCEA0E0
+
+[1;31mE (25263) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:[0m
+[1;31mE (25263) task_wdt:  - IDLE0 (CPU 0)[0m
+[1;31mE (25263) task_wdt: Tasks currently running:[0m
+[1;31mE (25263) task_wdt: CPU 0: busy_task[0m
+[1;31mE (25263) task_wdt: CPU 1: IDLE1[0m
+[1;31mE (25263) task_wdt: Print CPU 0 (current core) backtrace[0m
+
+
+Backtrace: 0x4200AB1E:0x3FC913D0 0x4200AF30:0x3FC913F0 0x40376E0D:0x3FC91420 0x40376915:0x3FCEA0A0 0x4200897C:0x3FCEA0C0 0x4200EAA2:0x3FCEA0E0
+
