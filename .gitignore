@@ -1,0 +1,17 @@
+# VS Code
+.vscode/compile_commands.json
+
+# ESP-IDF build files
+build/
+sdkconfig.old
+
+# Temporary files
+*.o
+*.a
+*.elf
+*.bin
+*.map
+
+# Python
+__pycache__/
+*.pyc
