@@ -15,3 +15,5 @@ sdkconfig.old
 # Python
 __pycache__/
 *.pyc
+
+**/build/
