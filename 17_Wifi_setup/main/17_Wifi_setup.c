@@ -4,10 +4,11 @@
 #include "nvs_flash.h"
 #include "freertos/FreeRTOS.h"
 #include "freertos/task.h"
+#include "wifi_secret.h"
 
 
-#define EXAMPLE_ESP_WIFI_SSID      "RobinHood_cluster"
-#define EXAMPLE_ESP_WIFI_PASS      "944688_4942"
+//#define EXAMPLE_ESP_WIFI_SSID      "RobinHood_cluster"
+//#define EXAMPLE_ESP_WIFI_PASS      "944688_4942"
 
 static const char *TAG = "wifi_setup";
 static void wifi_event_handler (void *arg, esp_event_base_t event_base,
@@ -62,6 +63,9 @@ static void wifi_init_as_station(void)
                                         &wifi_event_handler,
                                         NULL,
                                         NULL));
+
+#define EXAMPLE_ESP_WIFI_SSID      WIFI_SSID
+#define EXAMPLE_ESP_WIFI_PASS      WIFI_PASS
 
     wifi_config_t wifi_config =
     {
