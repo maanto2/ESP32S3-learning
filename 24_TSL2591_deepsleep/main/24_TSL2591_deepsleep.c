@@ -150,7 +150,15 @@ void app_main(void)
         {
             ESP_LOGI(TAG, "Interrupt triggered");
             int_triggered = false;
+
+            uint8_t clear_als_interrupt = 0xE6;
+            ESP_ERROR_CHECK(i2c_master_transmit(sensor,
+                &clear_als_interrupt, 1, 1000));
+
+            ESP_LOGI(TAG, "INT after clear: %d",
+                gpio_get_level(INT_PIN));
         }
+
         ESP_LOGI(TAG, "INT: %d", gpio_get_level(INT_PIN));
 
         // reading the channel 0 and channel 1 data from the sensor
@@ -187,9 +195,7 @@ void app_main(void)
 
             ESP_LOGI("TSL2591", "Lux: %.2f", lux);
         }
-        uint8_t clear_als_interrupt = 0xE6;
-        ESP_ERROR_CHECK(i2c_master_transmit(sensor, &clear_als_interrupt, 1, 1000));
-        ESP_LOGI(TAG, "INT after clear: %d", gpio_get_level(INT_PIN));
+
         vTaskDelay(pdMS_TO_TICKS(1000));
 
     }
