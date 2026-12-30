@@ -189,7 +189,7 @@ void configure_threshold_tsl2591(i2c_master_dev_handle_t sensor)
 }
 
 
-void read_light_sensor(i2c_master_dev_handle_t sensor)
+uint16_t read_light_sensor(i2c_master_dev_handle_t sensor)
 {
 
     // reading the channel 0 and channel 1 data from the sensor
@@ -225,7 +225,7 @@ void read_light_sensor(i2c_master_dev_handle_t sensor)
 
         ESP_LOGI("TSL2591", "Lux: %.2f", lux);
     }
-
+    return ch0;
 }
 
 void clear_tsl2591_interrupt(i2c_master_dev_handle_t sensor)
@@ -258,6 +258,9 @@ void enter_deep_sleep(void)
 void app_main(void)
 {
 
+    //variable to check CH0 level
+    uint16_t ch0_level = 0;
+    uint16_t THRESHOLD_CH0 = 1000; // example threshold value for CH0
 
     i2c_master_bus_handle_t i2c_bus ;
     i2c_master_dev_handle_t sensor;
@@ -281,7 +284,7 @@ void app_main(void)
             vTaskDelay(pdMS_TO_TICKS(300)); //small delay to allow sensor stabilization
             // read the initial light sensor values
             // run on powerup and deep sleep
-            read_light_sensor(sensor);
+            ch0_level = read_light_sensor(sensor);
 
             //clear any existing ALS interrupt
             // run on powerup and deep sleep
@@ -305,15 +308,19 @@ void app_main(void)
         vTaskDelay(pdMS_TO_TICKS(1000));
 
         //Read initial light sensor values
-        read_light_sensor(sensor);
+        ch0_level = read_light_sensor(sensor);
 
     }
 
+    while (ch0_level >= THRESHOLD_CH0)
+    {
+        vTaskDelay(pdMS_TO_TICKS(300)); // small delay to allow sensor stabilization
+        ch0_level = read_light_sensor(sensor);
+    }
+    clear_tsl2591_interrupt(sensor);
     // configure wakeup source for deep sleep
     configure_wakeup();
-
-    //enter deep sleep
+    // enter deep sleep
     enter_deep_sleep();
-
 
 }
