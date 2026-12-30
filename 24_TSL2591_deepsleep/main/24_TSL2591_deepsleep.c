@@ -7,6 +7,8 @@
 #include "driver/i2c_master.h"
 #include "esp_err.h"
 #include <inttypes.h>
+#include <stdbool.h>
+#include "driver/rtc_io.h"
 
 #define SDA_PIN GPIO_NUM_21
 #define SCL_PIN GPIO_NUM_47
@@ -19,30 +21,53 @@
 
 #define TAG "TSL2591"
 
-static volatile bool int_triggered = false;
 
+// not needed as EXT1_wakeup will handle the interrupt from the sensor
 // interrupt handler for the GPIO pin connected to the sensor's interrupt line
-static void IRAM_ATTR gpio_isr_handler( void *arg)
+
+// static volatile bool int_triggered = false;
+// static void IRAM_ATTR gpio_isr_handler( void *arg)
+// {
+//     int_triggered = true;
+// }
+
+
+// this is used for normal gpio interrupt handling
+// void init_gpio(void)
+// {
+
+//     gpio_config_t io_conf = {
+//         .pin_bit_mask = (1ULL << INT_PIN),
+//         .mode = GPIO_MODE_INPUT,
+//         .pull_up_en = GPIO_PULLUP_ENABLE,
+//         .pull_down_en = GPIO_PULLDOWN_DISABLE,
+//         .intr_type = GPIO_INTR_NEGEDGE,
+//     };
+
+//     ESP_ERROR_CHECK(gpio_config(&io_conf));
+//     // ESP_ERROR_CHECK(gpio_install_isr_service(0));
+//     // ESP_ERROR_CHECK(gpio_isr_handler_add(INT_PIN, gpio_isr_handler, NULL));
+
+// }
+
+void configure_rtc_gpio(void)
 {
-    int_triggered = true;
+    bool valid =rtc_gpio_is_valid_gpio(INT_PIN);
+    if (!valid) {
+        ESP_LOGE(TAG, "Invalid RTC GPIO: %d", INT_PIN);
+        return;
+    }
+
+    ESP_ERROR_CHECK(rtc_gpio_init(INT_PIN));
+    ESP_ERROR_CHECK(rtc_gpio_set_direction(INT_PIN, RTC_GPIO_MODE_INPUT_ONLY));
+    ESP_ERROR_CHECK(rtc_gpio_set_direction_in_sleep(INT_PIN, RTC_GPIO_MODE_INPUT_ONLY));
+    ESP_ERROR_CHECK(rtc_gpio_pullup_en(INT_PIN));
+    ESP_ERROR_CHECK(rtc_gpio_pulldown_dis(INT_PIN));
+
 }
 
-void app_main(void)
+void init_i2c(i2c_master_bus_handle_t *i2c_bus, i2c_master_dev_handle_t *sensor)
 {
-
-    i2c_master_bus_handle_t i2c_bus ;
-    i2c_master_dev_handle_t sensor;
-
-    gpio_config_t io_conf = {
-        .pin_bit_mask = (1ULL << INT_PIN),
-        .mode = GPIO_MODE_INPUT,
-        .pull_up_en = GPIO_PULLUP_ENABLE,
-        .pull_down_en = GPIO_PULLDOWN_DISABLE,
-        .intr_type = GPIO_INTR_NEGEDGE,
-    };
-    ESP_ERROR_CHECK(gpio_config(&io_conf));
-    ESP_ERROR_CHECK(gpio_install_isr_service(0));
-    ESP_ERROR_CHECK(gpio_isr_handler_add(INT_PIN, gpio_isr_handler, NULL));
 
 
     //i2c bus configuration
@@ -61,10 +86,14 @@ void app_main(void)
         .dev_addr_length = I2C_ADDR_BIT_LEN_7,
     };
 
-    ESP_ERROR_CHECK(i2c_new_master_bus(&i2c_conf, &i2c_bus));
-    ESP_ERROR_CHECK(i2c_master_bus_add_device(i2c_bus, &i2c_dev_conf, &sensor));
+    ESP_ERROR_CHECK(i2c_new_master_bus(&i2c_conf, i2c_bus));
+    ESP_ERROR_CHECK(i2c_master_bus_add_device(*i2c_bus, &i2c_dev_conf, sensor));
+
+}
 
 
+void init_tsl2591(i2c_master_dev_handle_t sensor)
+{
     uint8_t device_id;
     uint8_t command = TSL2591_CMD | TSL2591_NORMAL | 0x12 ;
 
@@ -72,8 +101,29 @@ void app_main(void)
         sensor, &command, 1, &device_id, 1, 1000));
 
     ESP_LOGI(TAG, "Sensor ID: 0x%02" PRIx8, device_id);
-    vTaskDelay(pdMS_TO_TICKS(3000));
+}
 
+void configure_gain_tsl2591(i2c_master_dev_handle_t sensor)
+{
+        //as per datasheet, setting a AGAIN of 00 (low gain) and ATIME 200ms (001)
+    // the control register at address 0x01 is used to set the gain and integration time
+    // writing 0x01 sets the gain to low (00) and the integration time to 200ms (001)
+
+    uint8_t control_command = TSL2591_CMD | TSL2591_NORMAL | 0x01;  // 0xA1
+    uint8_t gain_value = 0x01;
+
+    uint8_t gain_buffer[2] = {control_command, gain_value};
+    ESP_ERROR_CHECK(i2c_master_transmit(
+        sensor,
+        gain_buffer,
+        sizeof(gain_buffer),
+        1000
+    ));
+
+}
+
+void configure_tsl2591(i2c_master_dev_handle_t sensor)
+{
     // the command register bit 7 =1 indicates a command transaction
     // the bits 6:5 indicate the type of command (normal, special function, etc.)
     // the bits 4:0 indicate the register address within the device, in this case
@@ -95,22 +145,13 @@ void app_main(void)
         1000
     ));
 
-    //as per datasheet, setting a AGAIN of 01 (medium gain) and ATIME 200ms (001)
-    // the control register at address 0x01 is used to set the gain and integration time
-    // writing 0x01 sets the gain to low (00) and the integration time to 200ms (001)
 
-    uint8_t control_command = TSL2591_CMD | TSL2591_NORMAL | 0x01;  // 0xA1
-    uint8_t gain_value = 0x01;
-
-    uint8_t gain_buffer[2] = {control_command, gain_value};
-    ESP_ERROR_CHECK(i2c_master_transmit(
-        sensor,
-        gain_buffer,
-        sizeof(gain_buffer),
-        1000
-    ));
+}
 
 
+
+void configure_persist_tsl2591(i2c_master_dev_handle_t sensor)
+{
     uint8_t persistance = TSL2591_CMD | TSL2591_NORMAL | 0x0C;  // 0xAC
     uint8_t persisit_data = 0x03; // setting persistence to 3
 
@@ -125,7 +166,11 @@ void app_main(void)
         sizeof(tx_data_pers),
         1000
     ));
+}
 
+
+void configure_threshold_tsl2591(i2c_master_dev_handle_t sensor)
+{
     uint8_t ALS_threshold_data[5] = {
         TSL2591_CMD | TSL2591_NORMAL | 0x04,  // 0xA4
         0x00,  // AIL TL
@@ -141,62 +186,134 @@ void app_main(void)
         sizeof(ALS_threshold_data),
         1000
     ));
+}
 
 
-    while(1)
+void read_light_sensor(i2c_master_dev_handle_t sensor)
+{
+
+    // reading the channel 0 and channel 1 data from the sensor
+    // the channel 0 data is stored in registers 0x14 (low byte) and 0x15 (high byte)
+    // the channel 1 data is stored in registers 0x16 (low byte) and 0x17 (high byte)
+    uint8_t ch_command = TSL2591_CMD | TSL2591_NORMAL | 0x14;  // 0xB4
+    uint8_t data[4] = {0};
+    ESP_ERROR_CHECK(
+        i2c_master_transmit_receive(
+            sensor,
+            &ch_command,
+            1,
+            data,
+            sizeof(data),
+            1000
+        )
+    );
+    uint16_t ch0 = ((uint16_t)data[1] << 8) | data[0];
+    uint16_t ch1 = ((uint16_t)data[3] << 8) | data[2];
+    ESP_LOGI("TSL2591", "CH0: 0x%04" PRIx16, ch0);
+    ESP_LOGI("TSL2591", "CH1: 0x%04" PRIx16, ch1);
+
+    if (ch0 == 0xFFFF || ch1 == 0xFFFF || ch0 == 0 || ch0 <= ch1)
     {
+        ESP_LOGW("TSL2591", "Invalid or saturated reading");
+    }
+    else
+    {
+        float cpl = (200.0f * 1.0f) / 408.0f;
 
-        if (int_triggered)
+        float lux = ((float)(ch0 - ch1) *
+                    (1.0f - ((float)ch1 / (float)ch0))) / cpl;
+
+        ESP_LOGI("TSL2591", "Lux: %.2f", lux);
+    }
+
+}
+
+void clear_tsl2591_interrupt(i2c_master_dev_handle_t sensor)
+{
+    uint8_t clear_als_interrupt = 0xE6; //ALS clear
+    ESP_ERROR_CHECK(i2c_master_transmit(
+        sensor,
+        &clear_als_interrupt,
+        1,
+        1000
+    ));
+    ESP_LOGI("TSL2591", "INT pin level: %d", rtc_gpio_get_level(INT_PIN));
+}
+
+void configure_wakeup(void)
+{
+    uint64_t wakeup_mask = 1ULL << INT_PIN;
+    ESP_ERROR_CHECK(esp_sleep_enable_ext1_wakeup(wakeup_mask, ESP_EXT1_WAKEUP_ANY_LOW));
+    ESP_LOGI(TAG, "Wakeup configured for INT_PIN: %d", INT_PIN);
+}
+
+void enter_deep_sleep(void)
+{
+    ESP_LOGI(TAG, "Entering deep sleep...");
+    esp_deep_sleep_start();
+}
+
+
+
+void app_main(void)
+{
+
+
+    i2c_master_bus_handle_t i2c_bus ;
+    i2c_master_dev_handle_t sensor;
+
+    // initialize the GPIO for the interrupt pin
+    // init_gpio();
+
+    // configure the RTC GPIO for wakeup
+    configure_rtc_gpio();
+
+    // initialize the I2C bus
+    init_i2c(&i2c_bus,&sensor);
+
+    // initialize the sensor device handle
+    init_tsl2591(sensor);
+
+
+    if (esp_sleep_get_wakeup_cause() == ESP_SLEEP_WAKEUP_EXT1)
         {
-            ESP_LOGI(TAG, "Interrupt triggered");
-            int_triggered = false;
+            ESP_LOGI(TAG, "Wakeup from EXT1 detected");
+            vTaskDelay(pdMS_TO_TICKS(300)); //small delay to allow sensor stabilization
+            // read the initial light sensor values
+            // run on powerup and deep sleep
+            read_light_sensor(sensor);
 
-            uint8_t clear_als_interrupt = 0xE6;
-            ESP_ERROR_CHECK(i2c_master_transmit(sensor,
-                &clear_als_interrupt, 1, 1000));
-
-            ESP_LOGI(TAG, "INT after clear: %d",
-                gpio_get_level(INT_PIN));
+            //clear any existing ALS interrupt
+            // run on powerup and deep sleep
+            clear_tsl2591_interrupt(sensor);
         }
+    else
+    {
+        ESP_LOGI(TAG, "Powerup detected, initializing sensor...");
+        // configure the gain for the sensor
+        configure_gain_tsl2591(sensor);
 
-        ESP_LOGI(TAG, "INT: %d", gpio_get_level(INT_PIN));
+        // configure the persistence setting for the sensor
+        configure_persist_tsl2591(sensor);
 
-        // reading the channel 0 and channel 1 data from the sensor
-        // the channel 0 data is stored in registers 0x14 (low byte) and 0x15 (high byte)
-        // the channel 1 data is stored in registers 0x16 (low byte) and 0x17 (high byte)
-        uint8_t ch_command = TSL2591_CMD | TSL2591_NORMAL | 0x14;  // 0xA0
-        uint8_t data[4] = {0};
-        ESP_ERROR_CHECK(
-            i2c_master_transmit_receive(
-                sensor,
-                &ch_command,
-                1,
-                data,
-                sizeof(data),
-                1000
-            )
-        );
+        // configure the threshold settings for the sensor
+        configure_threshold_tsl2591(sensor);
 
-        uint16_t ch0 = ((uint16_t)data[1] << 8) | data[0];
-        uint16_t ch1 = ((uint16_t)data[3] << 8) | data[2];
-        ESP_LOGI("TSL2591", "CH0: 0x%04" PRIx16, ch0);
-        ESP_LOGI("TSL2591", "CH1: 0x%04" PRIx16, ch1);
-
-        if (ch0 == 0xFFFF || ch1 == 0xFFFF || ch0 == 0 || ch0 <= ch1)
-        {
-            ESP_LOGW("TSL2591", "Invalid or saturated reading");
-        }
-        else
-        {
-            float cpl = (200.0f * 1.0f) / 408.0f;
-
-            float lux = ((float)(ch0 - ch1) *
-                        (1.0f - ((float)ch1 / (float)ch0))) / cpl;
-
-            ESP_LOGI("TSL2591", "Lux: %.2f", lux);
-        }
+        // configure the sensor with initial settings
+        configure_tsl2591(sensor);
 
         vTaskDelay(pdMS_TO_TICKS(1000));
 
+        //Read initial light sensor values
+        read_light_sensor(sensor);
+
     }
+
+    // configure wakeup source for deep sleep
+    configure_wakeup();
+
+    //enter deep sleep
+    enter_deep_sleep();
+
+
 }
